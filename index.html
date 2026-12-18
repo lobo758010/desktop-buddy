@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desktop Buddy — Interactive Desktop Assistant</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #131a2e;
+      --border: #232d4b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #162242 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    header img {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    h1 {
+      font-size: 2.1rem;
+      letter-spacing: -0.02em;
+      color: #f8fafc;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-top: 4px;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 1.08rem;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .privacy-box {
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 24px;
+      font-size: 0.94rem;
+    }
+    .privacy-box strong { color: var(--green); }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="icon.png" alt="Desktop Buddy Icon">
+      <div>
+        <h1>Desktop Buddy</h1>
+        <p class="subtitle">A lightweight 3D desktop companion for Windows with calendar reminders, notes, Spotify lyrics &amp; mini-games.</p>
+        <span class="badge">Windows Desktop Overlay &bull; 100% Local Storage</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Google Calendar &amp; Tasks</h2>
+        <p>View your upcoming events and tasks directly on your desktop, create or edit meetings, and get timely reminder speech bubbles before events start.</p>
+      </div>
+      <div class="card">
+        <h2>Spotify &amp; Synced Lyrics</h2>
+        <p>Control playback and devices, browse your upcoming queue, watch Buddy sing synced lyrics, or open the full-screen Neon DJ Stage.</p>
+      </div>
+      <div class="card">
+        <h2>Local Notes &amp; Chess</h2>
+        <p>Keep quick notes linked to your calendar events and unwind with built-in offline chess against multiple difficulty levels.</p>
+      </div>
+      <div class="card">
+        <h2>3D Skins &amp; Accessories</h2>
+        <p>Customize your companion with built-in 3D characters, headwear, auras, a weekly growth plant, or import your own .obj / .png skins.</p>
+      </div>
+      <div class="card">
+        <h2>Optional Buddy AI</h2>
+        <p>Optionally connect your own Google Gemini API key to schedule events from chat or PDF files and control app features with step-by-step confirmation.</p>
+      </div>
+      <div class="card">
+        <h2>Privacy First</h2>
+        <p>Desktop Buddy has no external backend server. Your tokens, notes, and preferences stay exclusively on your own Windows PC.</p>
+      </div>
+    </section>
+
+    <div class="privacy-box">
+      <strong>Google API Data Notice:</strong> Desktop Buddy requests access to Google Calendar and Google Tasks solely to display, create, update, and complete your own schedule items inside the desktop app. Data is never sent to third-party servers or shared with anyone. Read our full <a href="privacy.html">Privacy Policy</a>.
+    </div>
+
+    <footer>
+      <div>&copy; Desktop Buddy</div>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
